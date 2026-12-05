@@ -1,0 +1,7 @@
+build/
+install/
+log/
+docker/
+pycache/
+*.pyc
+.vscode/
