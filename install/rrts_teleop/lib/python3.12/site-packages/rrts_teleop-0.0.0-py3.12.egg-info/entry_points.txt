@@ -1,0 +1,2 @@
+[console_scripts]
+arrow_teleop = rrts_teleop.arrow_teleop:main

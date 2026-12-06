@@ -1,0 +1,29 @@
+services:
+  hami:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: hami-ros2-jazzy
+    container_name: hami-ros
+    stdin_open: true
+    tty: true
+    network_mode: host
+    environment:
+      DISPLAY: ${DISPLAY}
+      WAYLAND_DISPLAY: ${WAYLAND_DISPLAY}
+      XDG_RUNTIME_DIR: ${XDG_RUNTIME_DIR}
+      PULSE_SERVER: ${PULSE_SERVER}
+      QT_X11_NO_MITSHM: "1"
+    volumes:
+      - ..:/workspace/rrts_ws
+      - hami_build:/workspace/rrts_ws/build
+      - hami_install:/workspace/rrts_ws/install
+      - hami_log:/workspace/rrts_ws/log
+      - /mnt/wslg:/mnt/wslg
+    working_dir: /workspace/rrts_ws
+    command: /bin/bash
+
+volumes:
+  hami_build:
+  hami_install:
+  hami_log:
