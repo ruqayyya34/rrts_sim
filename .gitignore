@@ -5,3 +5,20 @@ docker/
 pycache/
 *.pyc
 .vscode/
+
+# Generated ROS 2 build files
+/build/
+/install/
+/log/
+
+# Python cache
+**/pycache/
+*.pyc
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+*~
+*.swp
